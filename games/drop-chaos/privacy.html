@@ -18,57 +18,61 @@
     <main class="legal">
         <span class="eyebrow">DROP CHAOS</span>
         <h1>Privacy Policy</h1>
-        <p>Last updated: December 4, 2026</p>
+        <p>Last updated: December 25, 2026</p>
 
         <h2>1. Introduction</h2>
-        <p>Drop Chaos is a mobile game developed by Owlog Labs. This Privacy Policy explains how information is handled when you use the game, including its advertising, consent management and purchase features.</p>
+        <p>Drop Chaos (iOS bundle identifier <code>com.mustafayurtoglu.dropchaos</code>) is published by Mustafa Yurtoğlu (Owlog Labs). This Privacy Policy explains how information is handled when you use the game, including its advertising, consent management, and in-app purchase features.</p>
 
-        <h2>2. Local Game Data</h2>
-        <p>The game stores gameplay progress, coins, achievements, missions, upgrades, cosmetics, race records and preferences locally on your device.</p>
-        <p>Drop Chaos does not require a user account. Owlog Labs does not operate a backend server that collects your gameplay progress. The in-game league uses simulated rankings and fictional competitors rather than a live online multiplayer leaderboard.</p>
+        <h2>2. Data Stored on Your Device</h2>
+        <p>Drop Chaos stores gameplay progress locally on your device, including coins, achievements, missions, upgrades, cosmetics, race results, stage records, preferences, and rewarded-ad claim records used to prevent duplicate rewards.</p>
+        <p>Drop Chaos does not require a user account and does not operate a Drop Chaos backend server. The in-game league uses simulated rankings and fictional competitors rather than a live online leaderboard.</p>
 
         <h2>3. Advertising and Third-Party Services</h2>
-        <p>Drop Chaos integrates Google AdMob and Google User Messaging Platform (UMP) for advertising and privacy consent management.</p>
-        <p>These services may collect or process information such as:</p>
+        <p>Drop Chaos integrates Google AdMob (Google Mobile Ads SDK) and Google User Messaging Platform (UMP) on iOS for advertising and privacy consent management.</p>
+        <p>Advertising placements in the game:</p>
         <ul>
-            <li>IP addresses and approximate location derived from network information.</li>
-            <li>Device and advertising-related identifiers, where permitted.</li>
-            <li>Advertisement views, interactions and related activity.</li>
-            <li>Performance information, crash data and diagnostic information.</li>
-            <li>Privacy preferences and consent choices.</li>
+            <li>Optional rewarded ad after a race to double that race's coin reward.</li>
+            <li>Optional shop rewarded ad for 25 coins, up to 3 times per UTC day.</li>
+            <li>Occasional full-screen interstitial ads after the finish celebration and before race results, starting from race 6, with at least 3 races and 120 seconds between impressions.</li>
+            <li>Purchasing <strong>Remove Ads</strong> disables interstitial ads. Optional rewarded ads remain available.</li>
+            <li>Drop Chaos does not display banner ads or app-open ads.</li>
         </ul>
-        <p>This information may be used for advertising, measurement, analytics, service functionality and fraud prevention, subject to applicable permissions, privacy choices and legal requirements.</p>
-        <p>Google may process information under its own privacy policies:</p>
+        <p>Drop Chaos's own code does not collect or transmit personal data to a developer server and does not directly read Apple's advertising identifier (IDFA). When advertising and consent services are active, Google Mobile Ads SDK and Google UMP SDK may collect or process the following categories of data as declared in their Apple Privacy Manifests:</p>
+        <ul>
+            <li><strong>Device ID</strong> (for third-party advertising, developer advertising, analytics, and—if you grant tracking permission—tracking; linked to user).</li>
+            <li><strong>Advertising Data</strong> (for third-party advertising, developer advertising, and analytics; linked to user).</li>
+            <li><strong>Coarse Location</strong> (for third-party advertising, developer advertising, analytics, and consent/app functionality; linked to user by AdMob).</li>
+            <li><strong>Product Interaction</strong> (for third-party advertising, developer advertising, analytics, and consent/app functionality; linked to user by AdMob).</li>
+            <li><strong>Crash Data</strong> (for analytics; not linked to user).</li>
+            <li><strong>Performance Data</strong> (for third-party advertising, developer advertising, analytics, and consent/app functionality; not linked to user).</li>
+            <li><strong>Other Diagnostic Data</strong> (for third-party advertising, developer advertising, and analytics; not linked to user).</li>
+        </ul>
+        <p>Google processes data under its own privacy policies:</p>
         <ul>
             <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
             <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a></li>
         </ul>
 
-        <h2>4. Consent and Privacy Choices</h2>
-        <p>Where required, the game uses Google's consent management platform to present privacy choices before requesting advertisements.</p>
-        <p>You can review or change available advertising privacy preferences through the Privacy Options feature in the game's settings. Available choices depend on your region and applicable requirements.</p>
-        <p>The current implementation does not request Apple's App Tracking Transparency authorization. Publisher first-party identifiers are disabled in the advertising SDK configuration. Other permitted identifiers and advertising-related information may still be processed by third-party services.</p>
+        <h2>4. Consent, App Tracking Transparency, and Privacy Choices</h2>
+        <p>Where required by regional privacy laws (such as GDPR in the EEA/UK or US state privacy laws), Drop Chaos displays Google's UMP privacy message before requesting advertisements. You can refuse or manage these choices without losing access to gameplay, purchases, or optional rewarded ads permitted by your selection.</p>
+        <p>On iOS, after any applicable UMP privacy message is completed, Drop Chaos may present Apple's App Tracking Transparency (ATT) prompt: <em>"Your permission allows us to show more relevant ads and measure advertising performance."</em> If you decline, restrict, or have not granted tracking permission, Drop Chaos requests non-personalized ads. If you allow tracking, your regional UMP consent choices still apply.</p>
+        <p>You can review or change available regional advertising privacy preferences at any time via <strong>Privacy Options</strong> in the in-game Settings menu, and open this policy via <strong>Privacy Policy</strong> in Settings.</p>
 
         <h2>5. In-App Purchases</h2>
-        <p>When in-app purchases are available, transactions are processed through Apple's App Store and StoreKit services.</p>
-        <p>Owlog Labs does not receive your payment card details. The game may process product identifiers, transaction information and purchase entitlements to provide purchased content, prevent duplicate rewards and restore eligible purchases.</p>
+        <p>In-app purchases (Remove Ads and permanent character unlocks) are processed by Apple through the App Store and StoreKit. Owlog Labs does not receive your payment details and does not send purchase history to a Drop Chaos server. Drop Chaos reads verified entitlements directly from Apple StoreKit on your device to unlock and restore purchased content.</p>
         <p>Apple handles payment information according to its own <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</p>
 
         <h2>6. Data Retention and Deletion</h2>
-        <p>Local gameplay information is retained on your device to maintain your progress and preferences. Uninstalling the game generally removes its active local storage, although device backups and Apple purchase records may remain.</p>
-        <p>Information processed by Google or Apple is subject to their respective retention policies and privacy controls.</p>
-        <p>Owlog Labs does not maintain a centralized database of player accounts or gameplay records.</p>
+        <p>Local gameplay data is retained on your device to preserve your progress and preferences. Uninstalling the game removes its local app storage, though device backups and Apple purchase records may remain under Apple's controls. Data processed by Google or Apple is subject to their respective retention policies.</p>
 
         <h2>7. Children's Privacy</h2>
-        <p>Owlog Labs does not knowingly collect personal information directly from children through player accounts or registration forms. Advertising and third-party processing remain subject to applicable age-related privacy requirements.</p>
-        <p>If you believe that personal information has been processed improperly in connection with a child, please contact us.</p>
+        <p>Drop Chaos does not ask for your age, is not directed at children, and is not listed in Apple's Kids Category. Ad requests are configured with a maximum ad content rating of <strong>G</strong> (General Audiences). If you believe personal information has been processed improperly in connection with a child, please contact us.</p>
 
         <h2>8. Your Privacy Rights</h2>
-        <p>Depending on your jurisdiction, you may have rights relating to access, correction, deletion, objection, restriction of processing and withdrawal of consent.</p>
-        <p>You may contact Owlog Labs regarding privacy requests. Requests concerning information controlled by third-party services may also need to be directed to those providers.</p>
+        <p>Depending on your jurisdiction, you may have rights relating to access, correction, deletion, objection, restriction of processing, and withdrawal of consent. Requests concerning data processed by Google or Apple may also need to be directed to those providers.</p>
 
         <h2>9. Changes to This Policy</h2>
-        <p>This policy may be updated when game features, third-party services or legal requirements change. The latest version will be available on this page.</p>
+        <p>This policy may be updated when game features, third-party services, or legal requirements change. The latest version will be available on this page.</p>
 
         <h2>10. Contact</h2>
         <p>For privacy questions or requests, contact Owlog Labs at:</p>
